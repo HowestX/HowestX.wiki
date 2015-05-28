@@ -1,3 +1,24 @@
+# Links en resources
+
+## Devstack
+
+* [edX Developer Stack](https://github.com/edx/configuration/wiki/edX-Developer-Stack) op de edx-configuration wiki
+* [Developing on the edX Developer Stack](https://github.com/edx/edx-platform/wiki/Developing-on-the-edX-Developer-Stack) op de edx-platform wiki
+* [Running the Open edX Developer Stack](http://edx-installing-configuring-and-running.readthedocs.org/en/latest/devstack/run_devstack.html) op ReadTheDocs
+
+## Theming
+
+* [Stanford theming](https://github.com/edx/edx-platform/wiki/Stanford-Theming) op de edx-platform wiki
+* [Custom Theming](https://github.com/edx/edx-platform/wiki/Custom-Theming) op de edx-platform wiki
+
+## Architecture
+
+* [Open edX architecture](https://open.edx.org/contributing-to-edx/architecture)
+
+## LDAP
+
+* [Python LDAP authentication with Microsoft Active Directory](http://thomastoye.be/2015/ldap-with-python-and-ad/), fantastische post :)
+
 # Theme installeren
 
     $ cd themes # themes directory, doe dit op de gemounte NFS shares vanaf je eigen computer
