@@ -10,6 +10,8 @@
 
 * [Stanford theming](https://github.com/edx/edx-platform/wiki/Stanford-Theming) op de edx-platform wiki
 * [Custom Theming](https://github.com/edx/edx-platform/wiki/Custom-Theming) op de edx-platform wiki
+* [howestx-theme](https://github.com/HowestX/howestx-theme), het thema dat we gebruiken
+* [IONISx-theme](https://github.com/IONISx/edx-theme), waarvan ons thema is afgeleid
 
 ## Architecture
 
@@ -18,6 +20,21 @@
 ## LDAP
 
 * [Python LDAP authentication with Microsoft Active Directory](http://thomastoye.be/2015/ldap-with-python-and-ad/), fantastische post :)
+
+Testen:
+
+    import ldap
+    conn = ldap.initialize('ldap://howest-test-ad.cloudapp.net')
+    conn.protocol_version = 3
+    conn.set_option(ldap.OPT_REFERRALS, 0)
+    conn.simple_bind_s('glenn@howestedx.local', '123') # correct paswoord
+    conn.simple_bind_s('glenn@howestedx.local', '321') # verkeerd paswoord
+
+## Azure
+
+* [Azure Portal](https://portal.azure.com/), om in te loggen
+* [howest-test-ad.cloudapp.net](howest-test-ad.cloudapp.net): hostname van server die ook Active Directory draait (op poort 80 draait er niets). Er draait RDP (3389) en AD/LDAP (389)
+
 
 # Theme installeren
 
