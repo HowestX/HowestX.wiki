@@ -47,3 +47,10 @@ Testen:
     $ grunt # belangrijkste in de workflow, dit zal continu builden wanneer er files gewijzigd zijn
     $ grunt test # om te linten en code style te checken
     $ grunt build # one-time build, meestal wil je gewoon grunt omdat dat continu zal watchen
+
+# Theme editen
+
+    $ cd devstack # devstack directory, doe dit op de gemounte NFS shares vanaf je eigen computer
+    $ cd themes # themes directory, doe dit op de gemounte NFS shares vanaf je eigen computer
+    $ cd howestx-theme
+    $ grunt # belangrijkste in de workflow, dit zal continu builden wanneer er files gewijzigd zijn
